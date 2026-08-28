@@ -1,0 +1,28 @@
+; Engine configuration file.
+
+config_version=5
+
+[application]
+
+config/name="livewallpaper_module_tests"
+config/features=PackedStringArray("4.4", "GL Compatibility")
+run/main_scene="res://examples/main.tscn"
+
+[blazium]
+
+livewallpaper/enabled=true
+livewallpaper/cover_all_screens=true
+livewallpaper/pause_on_lock=false
+
+[display]
+
+window/size/borderless=true
+window/size/viewport_width=1920
+window/size/viewport_height=1080
+window/stretch/mode="disabled"
+
+[rendering]
+
+renderer/rendering_method="gl_compatibility"
+renderer/rendering_method.mobile="gl_compatibility"
+environment/defaults/default_clear_color=Color(0.08, 0.22, 0.42, 1)
